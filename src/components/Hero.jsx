@@ -1,5 +1,5 @@
 
-import kosmo from "../assets/kosmo.png";
+import kosmo from "../assets/kosmo.webp";
 import { styles } from "../styles";
 import SectionWrapper from "../hoc/SectionWrapper";
 
