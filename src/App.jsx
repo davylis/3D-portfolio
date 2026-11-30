@@ -13,6 +13,16 @@ const Works = lazy(() => import('./components/Works'));
 const Contact = lazy(() => import('./components/Contact'));
 const StarsCanvas = lazy(() => import('./components/Stars'));
 
+
+const Spinner = () => {
+  return (
+    <div className="flex items-center justify-center">
+      <div className="w-32 h-32 border-4 border-gray-300 border-t-blue-500 rounded-full animate-spin" />
+    </div>
+  );
+};
+
+
 function App() {
   const isHighPerformance = usePerformance();
 
@@ -25,7 +35,7 @@ function App() {
       <BrowserRouter>
                 <div className="relative z-0 w-screen bg-primary bg-center min-h-screen">
             {isHighPerformance && (
-              <Suspense fallback={<p>Loading Stars...</p>}>
+              <Suspense fallback={<Spinner/>}>
                  <div className="absolute inset-0"></div>
                 <StarsCanvas />
               </Suspense>
@@ -36,17 +46,16 @@ function App() {
             <Navbar />
             <Hero />
           </div>
-
-            <Suspense fallback={<p>Loading About...</p>}>
+            <Suspense fallback={<Spinner/>}>
               <About />
             </Suspense>
-            <Suspense fallback={<p>Loading Experience...</p>}>
+            <Suspense fallback={<Spinner/>}>
               <Experience />
             </Suspense>
-            <Suspense fallback={<p>Loading Works...</p>}>
+            <Suspense fallback={<Spinner/>}>
               <Works />
             </Suspense>
-            <Suspense fallback={<p>Loading Contact...</p>}>
+            <Suspense fallback={<Spinner/>}>
               <Contact />
             </Suspense>
           </div>
