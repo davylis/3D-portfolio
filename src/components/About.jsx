@@ -113,7 +113,7 @@ const About = () => {
 
         {/* 3D Model */}
         <div className="w-full lg:w-4/12 flex flex-col items-center">
-          <div className="hidden sm:flex w-full h-[700px] lg:h-[700px] flex flex-col items-center justify-center">
+          <div className="hidden lg:flex w-full h-[700px] flex-col items-center justify-center">
             <p className={`${styles.sectionSubText} hidden sm:block`}>
               Move me!
             </p>
