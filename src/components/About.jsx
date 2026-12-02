@@ -29,16 +29,16 @@ const About = () => {
   const isHighPerformance = usePerformance();
   const frontend = [
     "JavaScript - Programming Language",
-    "TypeScript — Programming Language",
+    "TypeScript - Programming Language",
     "React - JavaScript Library",
-    "Next.js — React Framework",
+    "Next.js - React Framework",
     "TailwindCSS - CSS Framework",
   ];
   const backend = [
     "Java - Programmng Language",
     "C# - Programming Language",
     "Node.js - JavaScript Runtime",
-    "NestJS — Node.js Framework",
+    "NestJS - Node.js Framework",
     "Spring Boot - Java Framework",
     "MySQL - Relational Database",
     "PostreSql - Database",
@@ -51,7 +51,7 @@ const About = () => {
     "Dockhand - Docker Management Tool",
     "Linux - Operating System",
     "Bash - Shell and Scripting Language",
-    "Jenkins - Automation Server|",
+    "Jenkins - Automation Server",
     "Postman - API Testing Tool",
   ];
 
