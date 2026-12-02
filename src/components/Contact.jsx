@@ -28,7 +28,7 @@ const Contact = () => {
     setLoading(true);
 
     emailjs.send(
-  'service_lekvpz8',
+  'service_fvi1utv',
   'template_fuphrvw', 
   {
     from_name: form.name,
