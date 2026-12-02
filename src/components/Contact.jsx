@@ -152,8 +152,8 @@ const Contact = () => {
     <FaGithub className='h-9 w-9'/>
   </a>
   <a
-   href="/assets/CV.pdf"
-    download="CV.pdf"
+   href="/assets/CV-Liisa-Davydov.pdf"
+    download="CV-Liisa-Davydov.pdf"
     className="w-16 h-16 flex items-center justify-center rounded-full bg-tertiary shadow-md shadow-primary hover:scale-110 transition-transform"
   >
     <FaFilePdf className="w-6 h-6" />
