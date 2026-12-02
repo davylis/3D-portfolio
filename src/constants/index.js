@@ -210,7 +210,7 @@ const projects = [
       },
     ],
     image: nebula,
-    source_code_link: "https://altzone.fi/fi",
+    source_code_link: "https://github.com/davylis/Web-Store-Project",
   },
   {
     name: "ALT Zone mobile game",
